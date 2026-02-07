@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>마파두부 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>마파두부 만들기</h1><hr>
+
+    <img src="c2.jpg" alt="마파두부"  width="300" height="200">
+    
+    <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px; ">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 재료 볶기</h4>
+    팬에 고추기름을 두르고 다진 파와 마늘을 볶다가, 향이 나면 다진 고기를 넣고 익혀줍니다.
+
+    <h4>2. 양념 넣기</h4>
+    고기가 익으면 두반장, 굴소스, 설탕을 넣고 살짝 볶아 불맛을 냅니다.
+
+    <h4>3. 끓이기</h4>
+    물을 붓고 끓어오르면 깍둑썰기한 두부를 넣습니다. 두부가 깨지지 않게 조심히 저어주세요.
+
+    <h4>4. 걸쭉하게 만들기</h4>
+    전분물을 조금씩 넣어가며 농도를 맞춘 뒤, 참기름을 살짝 둘러 마무리합니다.
+    <br><br>
+
+    <hr>
+    <button onclick="location.assign('./2-2_18.html');">중식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+        if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var tofu = n * 1;
+        var pork = n * 100;
+        var greenonion = n * 0.5;
+        var garlic = n * 0.5;
+        var chilioil = n * 1;
+        
+        var douban = n * 2;
+        var oyster = n * 1;
+        var sugar = n * 0.5;
+        var water = n * 1;
+
+        alert("두부: " + tofu + " 모\n" +
+              "다진 돼지고기: " + pork + " g\n" +
+              "대파: " + greenonion + " 대\n" +
+              "다진 마늘: " + garlic + " 큰술\n" +
+              "고추기름: " + chilioil + " 큰술\n" +
+              "물: " + water + " 컵\n\n" +
+              "[양념]\n" +
+              "두반장: " + douban + " 큰술\n" +
+              "굴소스: " + oyster + " 큰술\n" +
+              "설탕: " + sugar + " 큰술\n\n" );
+            }
+</script>
+</body>
+</html>

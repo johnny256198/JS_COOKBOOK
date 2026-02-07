@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>쿡북</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- 전체 레이아웃 시작 -->
+    <div class="page-container">
+
+        <!-- 1. 좌측 사이드바 (메뉴) -->
+        <aside id="sidebar-left" class="sidebar"></aside>
+
+        <!-- 2. 중앙 본문 (슬라이드쇼) -->
+        <main>
+            <h2 style="margin-bottom:10px; font-size: 40px; color:black">당신이 원하는 레시피</h2>
+            <hr>
+
+    <style>
+        #slideshow {
+            position: relative;
+            width: 100%; /* 가로 꽉 차게 변경 */
+            height: 500px; 
+            margin: 50px auto;
+            overflow: hidden; 
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        #slideshow img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            margin: 0; /* CSS 파일의 기본 여백 설정을 초기화 */
+        }
+
+        #slideshow img.active{
+            opacity: 1;
+        }
+    </style> 
+    <div id="slideshow">
+        <img src="k1.jpg" class="active" alt="불고기 이미지">
+        <img src="k2.jpg" alt="떡볶이 이미지">
+        <img src="c1.jpg" alt="볶음밥 이미지">
+        <img src="c2.jpg" alt="마파두부 이미지">
+        <img src="j1.jpg" alt="초밥 이미지">
+        <img src="j2.jpg" alt="돈까스 이미지">
+
+    </div>
+        </main>
+
+        <!-- 3. 우측 사이드바 (시계 및 위젯) -->
+        <aside id="sidebar-right" class="sidebar"></aside>
+
+    </div> <!-- page-container 끝 -->
+    
+    <script src="common.js"></script>
+    <script>
+        //슬라이드쇼
+        const slides = document.querySelectorAll("#slideshow img");
+        let current = 0;
+
+        function showNextSlide() {
+            slides[current].classList.remove("active");
+            current = (current + 1) % slides.length;
+            slides[current].classList.add("active");
+        }
+        setInterval(showNextSlide, 3000);
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한식</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="page-container">
+        
+        <!-- 좌측 메뉴 -->
+        <aside class="sidebar">
+            <a href="1-1_18.html" class="home-link" style="font-size: 40px; margin-bottom: 20px;">쿡북</a>
+            <nav class="nav-menu">
+                <a href="1-1_18.html">🏠 홈으로</a>
+                <a href="2-1_18.html" style="background:#ffe0d6; color:#ff7f50;">🍚 한식 요리</a>
+                <a href="2-2_18.html">🥟 중식 요리</a>
+                <a href="2-3_18.html">🍣 일식 요리</a>
+            </nav>
+        </aside>
+
+        <!-- 중앙 본문 -->
+        <main>
+    <h2>불고기 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="k1.jpg" onclick="location.href='3-k-1_18.html'">
+            </td>
+            <td>
+                불고기는 얇게 썬 고기를 간장 양념 등에 재워 불에 구워 먹는 한국의 대표적인 전통 고기 음식입니다.
+            </td>
+        </tr>
+    </table>
+
+    <h2>떡볶이 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="k2.jpg" onclick="location.href='3-k-2_18.html'"> 
+            </td>
+            <td>
+                떡볶이는 가래떡을 주재료로 하여 매콤달콤한 양념에 끓이거나 볶아 만든 한국의 대표적인 길거리 음식입니다.
+            </td>
+        </tr>
+    </table>
+
+    <h2>김밥 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="k3.jpg" onclick="location.href='3-k-3_18.html'"> 
+            </td>
+            <td>
+                김밥은 참기름과 소금으로 양념한 밥을 김에 여러 속재료와 함께 말아 낸 한국의 음식입니다.
+            </td>
+        </tr>
+            </table>
+        </main>
+
+        <!-- 우측 위젯 -->
+        <aside class="sidebar">
+            <div class="widget-box" style="display: flex; justify-content: space-between; padding: 15px 10px;">
+                <button class="banner-button" onclick="location.href='login.html'">로그인</button>
+                <button class="banner-button" onclick="location.href='2-4_18.html'">회원가입</button>
+            </div>
+            <div class="widget-box">
+                <h3>🎲 메뉴 추천</h3>
+                <p>오늘 뭐 먹지 고민될 땐?</p>
+                <button onclick="RandomMenu()" style="width:100%; margin-top:10px;">랜덤 뽑기</button>
+            </div>
+        </aside>
+
+    </div>
+
+<script>
+    function RandomMenu() {
+        if (!localStorage.getItem('userId')) {
+            alert("로그인 후 이용 가능한 기능입니다.");
+            location.href = 'login.html';
+            return;
+        }
+
+        var num = Math.floor(Math.random() * 3);
+        if (num == 0) {
+            alert("오늘의 추천 메뉴는 불고기입니다");
+        } else if (num == 1) {
+            alert("오늘의 추천 메뉴는 떡볶이입니다");
+        } else {
+            alert("오늘의 추천 메뉴는 김밥입니다");
+        }
+    }
+</script>
+</body>
+</html>

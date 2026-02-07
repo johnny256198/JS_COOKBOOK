@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>중식</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- 좌측 메뉴 -->
+        <aside class="sidebar">
+            <a href="1-1_18.html" class="home-link" style="font-size: 40px; margin-bottom: 20px;">쿡북</a>
+            <nav class="nav-menu">
+                <a href="1-1_18.html">🏠 홈으로</a>
+                <a href="2-1_18.html">🍚 한식 요리</a>
+                <a href="2-2_18.html" style="background:#ffe0d6; color:#ff7f50;">🥟 중식 요리</a>
+                <a href="2-3_18.html">🍣 일식 요리</a>
+            </nav>
+        </aside>
+
+        <!-- 중앙 본문 -->
+        <main>
+    <h2>볶음밥 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="c1.jpg" onclick="location.href='3-c-1_18.html'">
+            </td>
+            <td>
+                볶음밥은 쌀밥에 채소, 고기, 해산물 등 다양한 재료를 잘게 썰어 넣고 기름에 볶아 만든 음식입니다.
+            </td>
+        </tr>
+    </table>
+
+    <h2>마파두부 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="c2.jpg" onclick="location.href='3-c-2_18.html'"> 
+            </td>
+            <td>
+                마파두부는 부드러운 두부와 다진 고기, 두반장 베이스의 매콤한 소스가 어우러진 음식입니다.
+            </td>
+        </tr>
+    </table>
+        </main>
+
+        <!-- 우측 위젯 -->
+        <aside class="sidebar">
+            <div class="widget-box" style="display: flex; justify-content: space-between; padding: 15px 10px;">
+                <button class="banner-button" onclick="location.href='login.html'">로그인</button>
+                <button class="banner-button" onclick="location.href='2-4_18.html'">회원가입</button>
+            </div>
+            <div class="widget-box">
+                <h3>🎲 메뉴 추천</h3>
+                <p>오늘 뭐 먹지 고민될 땐?</p>
+                <button onclick="RandomMenu()" style="width:100%; margin-top:10px;">랜덤 뽑기</button>
+            </div>
+        </aside>
+    </div>
+
+<script>
+    function RandomMenu() {
+        if (!localStorage.getItem('userId')) {
+            alert("로그인 후 이용 가능한 기능입니다.");
+            location.href = 'login.html';
+            return;
+        }
+
+        var num = Math.floor(Math.random() * 2);
+        if (num == 0) {
+            alert("오늘의 추천 메뉴는 볶음밥입니다");
+        } else {
+            alert("오늘의 추천 메뉴는 마파두부입니다");
+        }
+    }
+</script>
+</body>
+</html>

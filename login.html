@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #loginForm {
+            display: inline-block;
+            width: 440px;
+            text-align: left;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        #loginForm input {
+            width: 77%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        #loginForm button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <!-- 1. 좌측 사이드바 -->
+        <aside id="sidebar-left" class="sidebar"></aside>
+
+        <!-- 2. 중앙 본문 -->
+        <main style="text-align: center; padding-top: 50px;">
+            <h2>로그인</h2>
+            <form id="loginForm">
+                <label>아이디: <input type="text" id="id" required></label><br><br>
+                <label>비밀번호: <input type="password" id="password" required></label><br>
+                <button type="submit">로그인</button>
+                <p style="text-align: center; font-size: 14px; margin-top: 15px;">
+                    계정이 없으신가요? <a href="2-4_18.html">회원가입</a>
+                </p>
+            </form>
+        </main>
+
+        <!-- 3. 우측 사이드바 -->
+        <aside id="sidebar-right" class="sidebar"></aside>
+    </div>
+    <script src="common.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

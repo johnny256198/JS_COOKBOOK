@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>볶음밥 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>볶음밥 만들기</h1><hr>
+
+    <img src="c1.jpg" alt="볶음밥"  width="300" height="200">
+
+    <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 파기름 내기</h4>
+    프라이팬에 식용유를 넉넉히 두르고 얇게 썬 대파를 넣어 약불에서 볶아 파기름을 만듭니다.
+
+    <h4>2. 스크램블 에그</h4>
+    파 향이 올라오면 대파를 한쪽으로 밀어두고, 빈 공간에 계란을 깨 넣어 스크램블을 만듭니다.
+
+    <h4>3. 밥 넣고 볶기</h4>
+    밥을 넣고 국자로 꾹꾹 눌러가며 밥알을 풀어주듯 센 불에서 볶습니다.
+
+    <h4>4. 간 맞추기</h4>
+    굴소스 1큰술을 넣고 빠르게 섞어주며 볶아냅니다. 부족한 간은 소금과 후추로 마무리합니다.<br><br><hr>
+    
+    <button onclick="location.assign('./2-2_18.html');">중식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+                if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var rice = n * 1;
+        var onion = n * 1;
+        var egg = n * 2;
+        var oyster = n * 1;
+        alert("밥: " + rice + " 공기\n" +
+              "대파: " + onion + " 대\n" +
+              "계란: " + egg + " 개\n" +
+              "굴소스: " + oyster + " 큰술\n\n");
+    }
+</script>
+</body>
+</html>

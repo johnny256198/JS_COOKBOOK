@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>초밥 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>초밥 만들기</h1><hr>
+
+    <img src="j1.jpg" alt="초밥"  width="300" height="200">
+    
+        <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 단촛물 만들기</h4>
+    식초, 설탕, 소금을 비율대로 섞어 설탕이 녹을 때까지 저어줍니다. (전자레인지에 살짝 돌려도 됩니다.)
+
+    <h4>2. 밥 양념하기</h4>
+    뜨거운 밥에 단촛물을 붓고 밥알이 으깨지지 않게 주걱을 세워 자르듯이 섞어준 뒤 식힙니다.
+
+    <h4>3. 생선 손질</h4>
+    횟감용 생선을 먹기 좋은 크기와 두께로 썰어 준비합니다.
+
+    <h4>4. 쥐기</h4>
+    손에 물을 살짝 묻히고 밥을 한입 크기로 뭉친 뒤, 와사비를 조금 바르고 생선을 올려 모양을 잡습니다.
+    <br><br>
+
+    <hr>
+    
+    <button onclick="location.assign('./2-3_18.html');">일식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+        if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var rice = n * 1;
+        var vinegar = n * 3;
+        var sugar = n * 2;
+        var salt = n * 0.5;
+        alert("갓 지은 밥: " + rice + " 공기\n" +
+              "횟감용 생선: " + n + " 인분(적당량)\n" +
+              "고추냉이: 취향껏\n\n" +
+              "[단촛물]\n" +
+              "식초: " + vinegar + " 큰술\n" +
+              "설탕: " + sugar + " 큰술\n" +
+              "소금: " + salt + " 큰술\n\n");
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>김밥 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>김밥 만들기</h1>
+    <hr>
+
+    <img src="k3.jpg" alt="김밥"  width="300" height="200">
+        <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인(1인분 = 5줄)</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 밥 양념하기</h4>
+    따뜻한 밥에 참기름, 소금, 통깨를 넣고 골고루 섞어 식혀줍니다.
+
+    <h4>2. 속재료 준비하기</h4>
+    당근은 채 썰어 볶고, 시금치는 데쳐서 무치고, 계란은 지단을 부쳐 길게 썰어줍니다. 햄과 맛살도 살짝 볶습니다.
+
+    <h4>3. 김 펴기</h4>
+    김발 위에 김의 거친 면이 위로 오게 놓습니다.
+
+    <h4>4. 말기</h4>
+    밥을 김의 2/3 정도 얇게 펴 바르고, 준비한 속재료를 올린 뒤 김발을 이용해 단단하게 말아줍니다. 먹기 좋게 썰어 완성합니다.
+    <br><br>
+
+    <hr>
+    
+    <button onclick="location.assign('./2-1_18.html');">한식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+        if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var seaweed = n * 5;
+        var rice = n * 3;
+        var radish = n * 5; 
+        var sesameOil = n * 2;
+        var sesame = n * 1;
+
+        alert("김밥용 김: " + seaweed + " 장\n" +
+              "밥: " + rice + " 공기\n" +
+              "단무지, 우엉: 각 " + radish + " 줄\n" +
+              "햄, 맛살, 당근, 시금치, 계란: 적당량\n\n" +
+              "[밥 밑간]\n" +
+              "참기름: " + sesameOil + " 큰술\n" +
+              "소금: 약간\n" +
+              "통깨: " + sesame + " 큰술");
+    }
+</script>
+</body>
+</html>

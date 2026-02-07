@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>돈까스 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>돈까스 만들기</h1><hr>
+
+    <img src="j2.jpg" alt="돈까스"  width="300" height="200">
+     
+    <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 고기 밑간</h4>
+    돼지고기는 칼등이나 망치로 두들겨 얇게 편 뒤, 소금과 후추를 뿌려 밑간을 합니다.
+
+    <h4>2. 튀김옷 입히기 </h4>
+    고기에 밀가루를 얇게 묻히고, 푼 계란물에 적신 뒤, 빵가루를 꾹꾹 눌러 꼼꼼하게 입힙니다.
+
+    <h4>3. 기름 예열</h4>
+    팬에 식용유를 넉넉히 붓고 170도 정도로 예열합니다. (빵가루를 떨어뜨렸을 때 바로 올라오면 적당합니다.)
+
+    <h4>4. 튀기기</h4>
+    돈까스를 넣고 앞뒤로 노릇노릇해질 때까지 튀겨냅니다. 건져서 기름을 빼고 먹기 좋게 썹니다.
+    <br><br>
+    <hr>
+
+    <button onclick="location.assign('./2-3_18.html');">일식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+        if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var pork = n * 300;
+        var flour = n * 1;
+        var egg = n * 2;
+        var crumb = n * 2;
+
+        alert("돼지고기 등심: " + pork + " g\n" +
+              "소금, 후추: 약간\n" +
+              "밀가루: " + flour + " 컵\n" +
+              "계란: " + egg + " 개\n" +
+              "빵가루: " + crumb + " 컵\n" +
+              "식용유: 튀김용(넉넉히)\n\n");
+    }
+</script>
+</body>
+</html>

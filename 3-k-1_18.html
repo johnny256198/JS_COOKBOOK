@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>불고기 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>불고기 만들기</h1>
+    <hr>
+
+    <img src="k1.jpg" alt="불고기"  width="300" height="200">
+    
+    <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 핏물 제거하기</h4>
+    소고기는 키친타월로 꾹꾹 눌러 핏물을 가볍게 제거해 주세요.
+
+    <h4>2. 양념장 만들기</h4>
+    볼에 간장, 설탕, 다진마늘, 참기름 등 양념 재료를 넣고 잘 섞어줍니다.
+
+    <h4>3. 재우기</h4>
+    고기에 양념장을 넣고 조물조물 버무려 약 30분간 재워둡니다. 이때 채 썬 양파도 같이 넣으면 좋습니다.
+
+    <h4>4. 볶기</h4>
+    달궈진 팬에 고기를 넣고 센 불에서 빠르게 볶아줍니다. 고기가 익으면 대파를 넣고 마무리합니다.
+    <br><br>
+
+    <hr>
+    
+    <button onclick="location.assign('./2-1_18.html');">한식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+
+<script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+        if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var beef = n * 600;
+        var onion = n * 0.5;
+        var greenonion = n * 1;
+        var pepper = n * 1;
+        var soy = n * 6;
+        var sugar = n * 2;
+        var syrup = n * 1;
+        var garlic = n * 1;
+        var sesame = n * 1;
+
+        alert("소고기 (불고기용): " + beef + " g\n" +
+              "양파: " + onion + " 개\n" +
+              "대파: " + greenonion + " 대\n" +
+              "홍고추: " + pepper + " 개\n\n" +
+              "[양념장]\n" +
+              "진간장: " + soy + " 큰술\n" +
+              "설탕: " + sugar + " 큰술\n" +
+              "물엿: " + syrup + " 큰술\n" +
+              "다진마늘: " + garlic + " 큰술\n" +
+              "참기름: " + sesame + " 큰술\n" +
+              "후추: 약간");
+    }
+</script>
+</body>
+</html>

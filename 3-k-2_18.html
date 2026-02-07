@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>떡볶이 레시피</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="1-1_18.html" class="home-link">쿡북</a>
+    <h1>떡볶이 만들기</h1>
+    <hr>
+
+    <img src="k2.jpg" alt="떡볶이"  width="300" height="200">
+    
+    <h3>[재료 준비]</h3>
+    인원수: <input type="number" id="q" value="1" style="width:100px">인분 
+    <button onclick="ingredient()">재료량 확인</button>
+
+    <h3>[조리 순서]</h3>
+
+    <h4>1. 재료 손질하기</h4>
+    떡은 물에 씻어 불려두고, 어묵과 대파는 먹기 좋은 크기로 썰어줍니다.
+
+    <h4>2. 육수 끓이기</h4>
+    냄비에 물 500ml를 넣고 끓입니다. (육수를 사용하면 더 깊은 맛이 납니다.)
+
+    <h4>3. 양념 풀기</h4>
+    물이 끓으면 준비한 고추장, 고춧가루, 설탕, 간장을 넣고 잘 풀어줍니다.
+
+    <h4>4. 끓이기</h4>
+    떡과 어묵, 대파를 넣고 국물이 걸쭉해질 때까지 중불에서 저어가며 끓여줍니다.
+    <br><br>
+
+    <hr>
+    
+    <button onclick="location.assign('./2-1_18.html');">한식</button>
+    <button onclick="location.assign('./1-1_18.html');">처음으로</button>
+    <script>
+    function ingredient() {
+        var n = document.getElementById("q").value;
+
+                if (n <= 0) {
+            alert("0보다 큰 값을 입력해주세요.");
+            return;
+        }
+
+        var riceCake = n * 300;
+        var fishCake = n * 2;
+        var greenonion = n * 1;
+        var water = n * 500;
+        var gochujang = n * 3;
+        var chilipowder = n * 1;
+        var sugar = n * 2;
+        var oligo = n * 1;
+        var soysauce = n * 2;
+
+        alert("떡볶이 떡: " + riceCake + " g\n" +
+              "사각 어묵: " + fishCake + " 장\n" +
+              "대파: " + greenonion + " 대\n" +
+              "물: " + water + " ml\n\n" +
+              "[양념장]\n" +
+              "고추장: " + gochujang + " 큰술\n" +
+              "고춧가루: " + chilipowder + " 큰술\n" +
+              "설탕: " + sugar + " 큰술\n" +
+              "올리고당: " + oligo + " 큰술\n" +
+              "간장: " + soysauce + " 큰술");
+    }
+</script>
+</body>
+</html>

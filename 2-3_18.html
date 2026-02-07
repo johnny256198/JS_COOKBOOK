@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>일식</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- 좌측 메뉴 -->
+        <aside class="sidebar">
+            <a href="1-1_18.html" class="home-link" style="font-size: 40px; margin-bottom: 20px;">쿡북</a>
+            <nav class="nav-menu">
+                <a href="1-1_18.html">🏠 홈으로</a>
+                <a href="2-1_18.html">🍚 한식 요리</a>
+                <a href="2-2_18.html">🥟 중식 요리</a>
+                <a href="2-3_18.html" style="background:#ffe0d6; color:#ff7f50;">🍣 일식 요리</a>
+            </nav>
+        </aside>
+
+        <!-- 중앙 본문 -->
+        <main>
+    <h2>초밥 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="j1.jpg" onclick="location.href='3-j-1_18.html'">
+            </td>
+            <td>
+                초밥은 식초를 섞은 밥에 신선한 생선, 해산물, 달걀, 채소 등을 얹거나 말아서 만드는 일본 음식입니다.
+            </td>
+        </tr>
+    </table>
+
+    <h2>돈까스 (이미지 클릭시 레시피 확인)</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="j2.jpg" onclick="location.href='3-j-2_18.html'"> 
+            </td>
+            <td>
+                돈까스는 얇게 저민 돼지고기에 빵가루를 입혀 기름에 튀긴 일본음식입니다.
+            </td>
+        </tr>
+    </table>
+        </main>
+
+        <!-- 우측 위젯 -->
+        <aside class="sidebar">
+            <div class="widget-box" style="display: flex; justify-content: space-between; padding: 15px 10px;">
+                <button class="banner-button" onclick="location.href='login.html'">로그인</button>
+                <button class="banner-button" onclick="location.href='2-4_18.html'">회원가입</button>
+            </div>
+            <div class="widget-box">
+                <h3>🎲 메뉴 추천</h3>
+                <p>오늘 뭐 먹지 고민될 땐?</p>
+                <button onclick="RandomMenu()" style="width:100%; margin-top:10px;">랜덤 뽑기</button>
+            </div>
+        </aside>
+    </div>
+
+<script>
+    function RandomMenu() {
+        if (!localStorage.getItem('userId')) {
+            alert("로그인 후 이용 가능한 기능입니다.");
+            location.href = 'login.html';
+            return;
+        }
+
+        var num = Math.floor(Math.random() * 2);
+        if (num == 0) {
+            alert("오늘의 추천 메뉴는 초밥입니다");
+        } else {
+            alert("오늘의 추천 메뉴는 돈까스입니다");
+        }
+    }
+</script>
+</body>
+</html>
